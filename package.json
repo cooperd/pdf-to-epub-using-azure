@@ -1,0 +1,26 @@
+{
+  "name": "ocr-coverter",
+  "version": "0.1.0",
+  "description": "Convert PDFs into EPUB files using Azure Document Intelligence Read OCR.",
+  "main": "src/cli.js",
+  "type": "commonjs",
+  "scripts": {
+    "convert": "node src/cli.js convert",
+    "analyze": "node src/cli.js analyze",
+    "test": "node --test"
+  },
+  "keywords": [
+    "azure",
+    "document-intelligence",
+    "ocr",
+    "pdf",
+    "epub"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@azure-rest/ai-document-intelligence": "^1.1.0",
+    "dotenv": "^16.6.1",
+    "jszip": "^3.10.1",
+    "pdf-lib": "^1.17.1"
+  }
+}
